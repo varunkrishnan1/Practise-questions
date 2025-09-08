@@ -1,0 +1,51 @@
+Objects in js :
+
+        --> We use {} insted of [] in this .
+        --> we give "keys" then into it the values . beacuse oject are key-pair values 
+        
+            Eg : let object = { name : "vk" , age : 21}
+                console.log(object)
+
+
+        --> We can access values inside object using 2 ways , 
+        1) Using "." dot notation.
+        2) or using "[' ']" inside this add the key .
+        3) Another way is "object de-structuring". we use this and can access multiple variables. 
+        
+
+        --> Now we are moving towards operators section.
+
+        1) in & hasOwnProperty  - if a specific key is present in the object or not .
+
+                Eg :  if('Age' in object1){
+                           console.log("yes")
+                        }else{
+                             console.log("no")
+                        }
+                
+                --> Always give the searching in single quotes.
+
+
+        2) hasOwnProperty - same as in but different in syntax
+
+            eg: console.log(object1.hasOwnProperty('Age'))
+
+
+        3) Now we can add another key-value pairs to the existing object . There are 3-4 ways .
+
+            --> Dot notation
+            --> Brackets
+            --> Object - has assign method
+            --> To return the keys name also u can use the Object method
+            --> To return the values  also u can use the Object method
+            
+        4) Now i need to convert the objects into key-value pairs (inside arrays)
+
+           Eg:  Object.entries(arrayname)
+
+        5) Delete a key-value pair
+
+            Eg : delete arrayname.keyname
+                
+
+        6) To update a key value pair we use "push" and do to delete we use "pop" from last index
